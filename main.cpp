@@ -1,4 +1,10 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <string>
+#include <vector>
+#include <algorithm>
+#include <cmath>
+#include <set>
+#include <map>
 #include "parser.h"
 
 #define all(v) v.begin(), v.end()
